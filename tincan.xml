@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://Digital-Information-in-a-Professional-World" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Digital Information in a Professional World</name>
+      <description lang="en-US">Digital information is ever-present in professional settings, from the ways in which we communicate, to the resources at our disposal. Over the course of this tutorial you will develop an understanding of the information you need in a professional context; how to search for and find the information required; and the many ways to communicate this information.&lt;strong&gt;At the end of this 15-minute tutorial you will be able to:&lt;/strong&gt;&lt;ol&gt;&lt;li aria-level=&#34;2&#34; dir=&#34;ltr&#34;&gt;Identify the information you need for workplace projects.&lt;/li&gt;&lt;li aria-level=&#34;2&#34; dir=&#34;ltr&#34;&gt;Select appropriate digital tools to find the information you need.&lt;/li&gt;&lt;li aria-level=&#34;2&#34; dir=&#34;ltr&#34;&gt;Develop good practices for communicating information in digital environments.&lt;/li&gt;&lt;/ol&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://Digital-Information-in-a-Professional-World/1b3ZoN7OJ7cfTG9nCbBwhJuoikta8_7L" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Welcome /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/1SwUc_-auqeEPlUkCMyFD8ltdC7bxo0s" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Preparing for the Workplace/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/Wfr78Y6ZKJFAHTAhPLFi2Jo0wZvF4XzH" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Identifying the Information Needed in Professional Contexts/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/OI-jAq5CwQQqVHC1gLeajwTVt7K5VqJ1" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Using Digital Tools to Find Professional Information /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/yR_KV-4SY_UZUNcN4aXF7NP2p-keN7dl" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Communicating Information Using Digital Tools/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/aV6lx1-6vW4oUupCizVXY_ZwqIpzc6y2" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Summary/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Information in a Professional World Quiz/quiz</name>
+      <description lang="en-US">Now you have reached the end of this tutorial, it&#39;s time to test your knowledge of digital information in a professional world with our short quiz. We&#39;ll be asking you questions related to the topics covered in the tutorial, so if you want to revise any of the content now is the time to do so.&amp;nbsp;You can attempt the quiz as many times as you like, but you must achieve 100% to pass.</description>
+    </activity>
+                                  
+<activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7/clo6wyrxg0002356ykwlhogcl" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">You have been tasked with writing a report on client relations in a law library. To begin your search, you decide on a number of keywords.&amp;nbsp;Identify from the list below the keywords you could put to use for this search.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clo6wyrxi0003356yuqn4vnt5</correctResponsePattern>
+    <correctResponsePattern>choice_clo6wyrxi0004356yrfzih3ka</correctResponsePattern>
+    <correctResponsePattern>choice_clo6x0who007l356y8mxy64di</correctResponsePattern>
+    <correctResponsePattern>choice_clo6x0ylw007u356yipojol23</correctResponsePattern>
+    <correctResponsePattern>choice_clo6x14tg008c356yn40p8b81</correctResponsePattern>
+    <correctResponsePattern>choice_clo6x1883008p356yjse0ncuc</correctResponsePattern>
+    <correctResponsePattern>choice_clo6x1c4f0093356ygmhj94kx</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clo6wyrxi0003356yuqn4vnt5</id>
+    <description lang="en-US">Client</description>
+  </component>
+    <component>
+    <id>choice_clo6wyrxi0004356yrfzih3ka</id>
+    <description lang="en-US">Legal</description>
+  </component>
+    <component>
+    <id>choice_clo6x0who007l356y8mxy64di</id>
+    <description lang="en-US">Law</description>
+  </component>
+    <component>
+    <id>choice_clo6x0ylw007u356yipojol23</id>
+    <description lang="en-US">Information</description>
+  </component>
+    <component>
+    <id>choice_clo6x14tg008c356yn40p8b81</id>
+    <description lang="en-US">Library</description>
+  </component>
+    <component>
+    <id>choice_clo6x1883008p356yjse0ncuc</id>
+    <description lang="en-US">Customer</description>
+  </component>
+    <component>
+    <id>choice_clo6x1c4f0093356ygmhj94kx</id>
+    <description lang="en-US">Client relations</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7/clo6xacz800g1356y0awwi8wq" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or false? Tailoring language and content to suit the comprehension levels of different audiences is crucial in digital information dissemination.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clo6xacza00g2356yywwvn7ov</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clo6xacza00g2356yywwvn7ov</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_clo6xacza00g3356y3dif39dm</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7/cl154rh8x0066266mmggj6t0c" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">In your role as a research assistant, you have been tasked with conducting a literature review for a new academic study. You must identify key sources and relevant information to support the research project.What action demonstrates your ability to make a judgement in identifying the specific information you need to complete the project?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154sz820069266mvt2rla5c</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154rh8x0067266m46zenscc</id>
+    <description lang="en-US">Choosing random sources without considering their relevance to the research topic.</description>
+  </component>
+    <component>
+    <id>choice_cl154rh8x0068266mx80dvvgv</id>
+    <description lang="en-US">Consulting unrelated studies from different fields to broaden the research scope.</description>
+  </component>
+    <component>
+    <id>choice_cl154sz820069266mvt2rla5c</id>
+    <description lang="en-US">Selecting recent and reputable scholarly articles focused on the specific research topic.</description>
+  </component>
+    <component>
+    <id>choice_cl154tcxe006a266mzdj387oi</id>
+    <description lang="en-US">Relying solely on the opinions of colleagues without conducting independent research.</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7/clo8flga50023356y2icyic53" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">The manager of a new recruit asks them to gather some information for a board meeting at the end of the week. Although the new recruit is eager to get started, they are unsure of exactly what information they need to gather.Do they:</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clo8flga70025356yeii11bpr</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clo8flga70024356ycfm5bi3u</id>
+    <description lang="en-US">Continue with the information gathering task and present it to their manager before the board meeting.</description>
+  </component>
+    <component>
+    <id>choice_clo8flga70025356yeii11bpr</id>
+    <description lang="en-US">Double-check with their manager before beginning, to ensure they understand the task fully.</description>
+  </component>
+    <component>
+    <id>choice_clo8fp3l60026356ykqhbdrhz</id>
+    <description lang="en-US">Do neither.</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Digital-Information-in-a-Professional-World/Go2C4dsGdMRb1ghVgv9sT5JC-GJDjzh7/cloec12mr007b356yhe49kfak" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Select which of the following options about optimising your search results is FALSE.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cloec2i6z007g356yn0e8j06i</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cloec12mw007c356ym0qgxiw9</id>
+    <description lang="en-US">Planning your searches before you begin, for instance making a list of where you will search and terms you will use.</description>
+  </component>
+    <component>
+    <id>choice_cloec12mw007d356yskrktb5t</id>
+    <description lang="en-US">Knowing the open access resources that you can employ.</description>
+  </component>
+    <component>
+    <id>choice_cloec1xkz007e356y3xutxa2z</id>
+    <description lang="en-US">Understanding the systems that your workplace or your industry uses and how to navigate them effectively.</description>
+  </component>
+    <component>
+    <id>choice_cloec25ky007f356yo8zbax80</id>
+    <description lang="en-US">Recognising who within the workplace can best advise you in best practice or the use of resources.</description>
+  </component>
+    <component>
+    <id>choice_cloec2i6z007g356yn0e8j06i</id>
+    <description lang="en-US">Only&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;using Google and websites such as Wikipedia to source your information.</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://Digital-Information-in-a-Professional-World/HubLtebFmT3ed0gOZ6z4Vwx8OOdXjc6w" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Digital-Information-in-a-Professional-World/cEh7PoAB7Nr68_nZ3PFnfW9bpRBn1az_" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
